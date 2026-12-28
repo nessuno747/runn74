@@ -28,3 +28,9 @@ Privilegiare la raccolta cardiaca. Escludere WKInterfaceDevice.play durante tale
 - Prima di M5 decidere separatamente per 5 km e distanza personalizzata. Entrambe escluse in assenza di conferma.
 - Prima di M6 definire conservazione dopo cancellazione in Salute, protezione dei backup e criteri di unione fra fonti.
 - Prima di M7 approvare metodologie sportive, limiti delle stime e regole per storico insufficiente dopo la verifica delle fonti.
+
+## ADR 006 · Trasporto M2 a seduta singola
+
+Decisione implementativa del 28 dicembre 2026 circoscritta a M2. Il [contesto applicativo sostituibile](https://developer.apple.com/documentation/watchconnectivity/wcsession/updateapplicationcontext(_:)) è sufficiente nelle due direzioni finché il telefono può creare la prossima seduta solo dopo aver registrato il risultato precedente. Ogni nuova prescrizione porta anche l’ultima ricevuta. La generazione impedisce a una consegna arretrata di riaprire una corsa terminata. Il contesto è ricostruibile dall’archivio locale e resta entro 4 KiB. Non viene inviata la cronologia.
+
+Questa scelta restringe il protocollo generale descritto in ADR 004. Prima di introdurre più risultati in sospeso o campioni, passare alla coda persistente per evento e ai trasferimenti di file con manifest. Senza questa estensione la sostituzione del contesto potrebbe perdere dati.

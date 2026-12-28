@@ -1,6 +1,6 @@
 import Foundation
 
-public struct ScheduledWorkout: Sendable, Equatable, Identifiable {
+public struct ScheduledWorkout: Sendable, Equatable, Identifiable, Codable {
     public let id: UUID
     public let start: Date
     public let durationSeconds: Int
@@ -12,19 +12,22 @@ public struct ScheduledWorkout: Sendable, Equatable, Identifiable {
     }
 }
 
-public struct RecordedActivity: Sendable, Equatable, Identifiable {
+public struct RecordedActivity: Sendable, Equatable, Identifiable, Codable {
     public let id: UUID
     public let workoutID: UUID?
     public let start: Date
     public let durationSeconds: Int
     public let distanceMeters: Double
+    public let isPartial: Bool
 
-    public init(id: UUID, workoutID: UUID?, start: Date, durationSeconds: Int, distanceMeters: Double) {
+    public init(id: UUID, workoutID: UUID?, start: Date, durationSeconds: Int,
+                distanceMeters: Double, isPartial: Bool = false) {
         self.id = id
         self.workoutID = workoutID
         self.start = start
         self.durationSeconds = durationSeconds
         self.distanceMeters = distanceMeters
+        self.isPartial = isPartial
     }
 
     public var averageSecondsPerKilometer: Double? {

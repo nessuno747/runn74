@@ -1,6 +1,6 @@
 # Roadmap e criteri di uscita
 
-Ordine incrementale. Ogni fase richiede revisione indipendente, misure indicate in [Prestazioni](PERFORMANCE.md), prove in [Collaudo](TESTING.md) e aggiornamento dei limiti. Le prove bloccate rimangono aperte. M0 approvata il 28 dicembre 2026. M1 in corso, con collaudo fisico pendente. Le attività future sono proposte.
+Ordine incrementale. Ogni fase richiede revisione indipendente, misure indicate in [Prestazioni](PERFORMANCE.md), prove in [Collaudo](TESTING.md) e aggiornamento dei limiti. Le prove bloccate rimangono aperte. M0 approvata il 28 dicembre 2026. M1 verificata su iPhone fisico, collaudo Watch sospeso dal proprietario. M2 in verifica su Mac e simulatori. Le attività future sono proposte.
 
 | M | Consegna e responsabili | Evidenza necessaria |
 |---|---|---|

@@ -6,6 +6,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		CC0000000000000000000012 = {isa = PBXBuildFile; fileRef = CC0000000000000000000010; };
+		BB1000000000000000000002 /* WatchRunView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000002; };
+		BB0000000000000000000001 /* PhoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000001; };
+		BB1000000000000000000000 /* WatchBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000000; };
+		BB0000000000000000000000 /* WatchBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000000; };
 		611188B62DBAB343129EB709 /* Run74Watch.app in Embed Watch Content */ = {
 			isa = PBXBuildFile;
 			fileRef = CE2618B2CE4C758539A5BBF1 /* Run74Watch.app */;
@@ -34,6 +39,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		CC0000000000000000000014 = {isa = PBXContainerItemProxy; containerPortal = 985959785319747668373CC6; proxyType = 1; remoteGlobalIDString = 1F28368CF7CD7EBB767D5E61; remoteInfo = Run74; };
 		17EFE935782E6DB864B38F81 /* Watch Proxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 985959785319747668373CC6 /* Project */;
@@ -58,6 +64,11 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		CC0000000000000000000011 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = Run74UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CC0000000000000000000010 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tests/UI/ScheduleTests.swift; sourceTree = "<group>"; };
+		AA0000000000000000000002 /* WatchRunView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Apps/Shared/WatchRunView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000001 /* PhoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Apps/Shared/PhoneView.swift; sourceTree = "<group>"; };
+		AA0000000000000000000000 /* WatchBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Apps/Shared/WatchBridge.swift; sourceTree = "<group>"; };
 		14761DC3C39CC04628150778 /* Run74App.swift */ = {
 			isa = PBXFileReference;
 			lastKnownFileType = sourcecode.swift;
@@ -103,6 +114,7 @@
 		4EDC8BFAFC6BD936B849F38C /* Products */ = {
 			isa = PBXGroup;
 			children = (
+				CC0000000000000000000011,
 				4F791023103D379F1F345874 /* Run74.app */,
 				CE2618B2CE4C758539A5BBF1 /* Run74Watch.app */,
 			);
@@ -112,6 +124,10 @@
 		EB814BE3CA3B78C0734C5605 /* Main */ = {
 			isa = PBXGroup;
 			children = (
+				CC0000000000000000000010,
+				AA0000000000000000000000 /* WatchBridge.swift */,
+				AA0000000000000000000001 /* PhoneView.swift */,
+				AA0000000000000000000002 /* WatchRunView.swift */,
 				14761DC3C39CC04628150778 /* Run74App.swift */,
 				4EDC8BFAFC6BD936B849F38C /* Products */,
 			);
@@ -120,6 +136,7 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		CC0000000000000000000019 = {isa = PBXNativeTarget; buildConfigurationList = CC0000000000000000000018; buildPhases = (CC0000000000000000000013,); buildRules = (); dependencies = (CC0000000000000000000015,); name = Run74UITests; productName = Run74UITests; productReference = CC0000000000000000000011; productType = "com.apple.product-type.bundle.ui-testing"; };
 		1F28368CF7CD7EBB767D5E61 /* Run74 */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 4CB836D08484EC63BFE56C17 /* Configurations for Run74 */;
@@ -186,6 +203,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
+				CC0000000000000000000019,
 				1F28368CF7CD7EBB767D5E61 /* Run74 */,
 				EBA2D0FCDFA97EA0D01EA7E4 /* Run74Watch */,
 			);
@@ -208,10 +226,13 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		CC0000000000000000000013 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (CC0000000000000000000012,); runOnlyForDeploymentPostprocessing = 0; };
 		0A5C7794717485D5477D5CE7 /* Run74 Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BB0000000000000000000000 /* WatchBridge.swift in Sources */,
+				BB0000000000000000000001 /* PhoneView.swift in Sources */,
 				0D5C2C7B4CE92CC3D6C89BC0 /* Run74App.swift in Run74 */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -220,6 +241,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BB1000000000000000000000 /* WatchBridge.swift in Sources */,
+				BB1000000000000000000002 /* WatchRunView.swift in Sources */,
 				ABC78508D673B6F66CB44204 /* Run74App.swift in Run74Watch */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -227,6 +250,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		CC0000000000000000000015 = {isa = PBXTargetDependency; target = 1F28368CF7CD7EBB767D5E61; targetProxy = CC0000000000000000000014; };
 		5DF5377EA56B3A68BB26D403 /* Watch Dependency */ = {
 			isa = PBXTargetDependency;
 			target = EBA2D0FCDFA97EA0D01EA7E4 /* Run74Watch */;
@@ -235,6 +259,8 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		CC0000000000000000000017 = {isa = XCBuildConfiguration; buildSettings = { GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.run74.personal.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = iphonesimulator; IPHONEOS_DEPLOYMENT_TARGET = 27.0; TEST_TARGET_NAME = Run74; TARGETED_DEVICE_FAMILY = 1; }; name = Release; };
+		CC0000000000000000000016 = {isa = XCBuildConfiguration; buildSettings = { GENERATE_INFOPLIST_FILE = YES; PRODUCT_BUNDLE_IDENTIFIER = com.run74.personal.uitests; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; SUPPORTED_PLATFORMS = iphonesimulator; IPHONEOS_DEPLOYMENT_TARGET = 27.0; TEST_TARGET_NAME = Run74; TARGETED_DEVICE_FAMILY = 1; }; name = Debug; };
 		E20609128BE34B268B1C1700 /* Project Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -320,6 +346,8 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_ENTITLEMENTS = Apps/watchOS/Run74Watch.entitlements;
+				INFOPLIST_FILE = Apps/watchOS/Info.plist;
 				SDKROOT = watchos;
 				TARGETED_DEVICE_FAMILY = 4;
 				WATCHOS_DEPLOYMENT_TARGET = 27.0;
@@ -340,6 +368,8 @@
 					"@executable_path/Frameworks",
 				);
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				CODE_SIGN_ENTITLEMENTS = Apps/watchOS/Run74Watch.entitlements;
+				INFOPLIST_FILE = Apps/watchOS/Info.plist;
 				SDKROOT = watchos;
 				TARGETED_DEVICE_FAMILY = 4;
 				WATCHOS_DEPLOYMENT_TARGET = 27.0;
@@ -353,6 +383,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		CC0000000000000000000018 = {isa = XCConfigurationList; buildConfigurations = (CC0000000000000000000016, CC0000000000000000000017,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
 		98D3DFB471B5C81510F8AAEF /* Configurations for Project */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

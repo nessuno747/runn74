@@ -53,3 +53,9 @@ Mac arm64 macOS 27.4, Xcode 27.3, Release, archivio temporaneo su disco. Comando
 | Picco RSS del processo benchmark | 23.822.336 byte |
 
 Le query misurano il ritorno dei valori di dominio, senza rendering. Riapertura nello stesso processo, cache del sistema non svuotata. Prova favorevole al mantenimento di SwiftData per M2. Questi tempi non misurano l’avvio delle app, il consumo del Watch o l’elaborazione di un milione di misurazioni reali. Confronti per taglia, avvio a freddo, Instruments ed energia su hardware restano aperti.
+
+## M2 · 28 dicembre 2026
+
+Ripetuto StoreBenchmark Release su Mac con lo stesso carico sintetico di M1 e schema aggiornato. Popolamento 5,42 s, riapertura e lettura 1,58 ms. Su 30 intervalli, p95 di 0,23 ms per sette giorni e 0,28 ms per 31 giorni. Picco RSS 24.117.248 byte, circa 0,3 MB sopra M1. Nessuno sforamento della soglia preliminare per query. La diversa attività del Mac durante le due prove impedisce di attribuire il miglioramento dei tempi al codice.
+
+Il limite di 4096 byte è verificato in ricezione. Non sono stati misurati durata di consegna, costo radio, ritentativi effettivi o tempo di disponibilità sul Watch. La prova del trasporto sul simulatore è rimasta in attesa di attivazione. Nessuna conclusione sulle prestazioni fisiche.

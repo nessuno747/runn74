@@ -47,3 +47,9 @@ Backup logico completo fuori allenamento a scritture sospese, con manifest, vers
 RunSchemaV1 contiene la sola seduta datata con durata. RunSchemaV2 aggiunge attività e blocco sintetico con migrazione leggera. Il collegamento alla prescrizione è un UUID facoltativo per permettere una registrazione autonoma. Salvataggi locali a parità di UUID sostituiscono il riepilogo. I lotti contengono da 1 a 500 elementi con ID distinti. La query per intervallo ha limite obbligatorio da 1 a 500 e ordinamento per data e UUID.
 
 Un solo flusso di prova per attività. Blocco da 1 a 65.536 byte, chiave attività e sequenza. La replica identica è accettata, quella incompatibile è respinta. Il payload opaco serve a misurare la persistenza. Codec dei sensori, manifest, protezione a dispositivo bloccato e checkpoint di corsa restano da realizzare. Nessuna migrazione automatica con cancellazione del database in caso di errore.
+
+## M2 · Versioni 3 e 4
+
+V3 aggiunge lo stato Exchange con ruolo, generazione, seduta corrente, ultimo risultato e conferme. Activity distingue le registrazioni parziali. V4 aggiunge HealthWrite per gli UUID in attesa di conferma da Salute. La registrazione locale e i marcatori pendenti vengono salvati insieme. Una ricevuta dell’iPhone non elimina HealthWrite. Il Watch conserva l’ultimo risultato e non elimina i precedenti ancora da riconciliare con Salute. Il telefono conserva lo storico. Nella versione iniziale zero metri è visualizzato come distanza non rilevata e non produce un passo. Non è ancora possibile distinguere una distanza realmente nulla da un dato assente.
+
+Il messaggio JSON v1 contiene generazione, seduta oppure risultato e ricevuta. Chiavi ordinate, limite di 4096 byte, controlli su ruolo, ID, valori e versione. Le repliche identiche sono innocue. Un Watch vergine può accettare una prescrizione completa anche dopo la prima generazione. Questo non ricostruisce risultati persi prima della consegna.

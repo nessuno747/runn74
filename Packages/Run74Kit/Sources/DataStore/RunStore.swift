@@ -10,7 +10,7 @@ public enum RunStoreError: Error, Equatable {
 @ModelActor
 public actor RunStore {
     private typealias Workout = RunSchemaV2.Workout
-    private typealias Activity = RunSchemaV2.Activity
+    private typealias Activity = RunSchemaV3.Activity
     private typealias SampleBlock = RunSchemaV2.SampleBlock
 
     /// The URL must be a dedicated storage directory. Its entire contents are excluded from backup.
@@ -20,7 +20,7 @@ public actor RunStore {
         var values = URLResourceValues()
         values.isExcludedFromBackup = true
         try directory.setResourceValues(values)
-        let schema = Schema(versionedSchema: RunSchemaV2.self)
+        let schema = Schema(versionedSchema: RunSchemaV4.self)
         let config = ModelConfiguration(schema: schema, url: directory.appending(path: "Run74.store"),
                                         cloudKitDatabase: .none)
         let container = try ModelContainer(for: schema, migrationPlan: RunMigration.self, configurations: [config])
@@ -104,7 +104,7 @@ public actor RunStore {
         else { throw RunStoreError.invalidBatch }
     }
 
-    private func commit() throws {
+    func commit() throws {
         do { try modelContext.save() }
         catch {
             modelContext.rollback()

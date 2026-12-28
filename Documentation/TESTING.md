@@ -43,3 +43,15 @@ xcodebuild test -scheme Run74Kit-Package -destination 'platform=watchOS Simulato
 ### Prima installazione fisica M1
 
 iPhone 16 con iOS 27.2.1 e modalità sviluppatore attiva. Il profilo generato per la destinazione generica non includeva il telefono (0xe8008012). La build Debug destinata al telefono con registrazione e aggiornamento automatico del provisioning ha risolto l’errore. Firma verificata con codesign e installazione di Run74 0.1.0 (1) confermata da devicectl. Dopo un primo avvio negato da iOS, il proprietario ha confermato che Run74 si apre sul telefono. Installazione e prove sul Watch fisico sospese su richiesta del proprietario. Team fornito localmente a entrambi i target senza registrarlo in Git.
+
+## M2 · 28 dicembre 2026
+
+Xcode 27.3. Superati 13 test del package su ciascuno dei tre ambienti, Mac arm64, iPhone 16 simulato e Apple Watch SE 3 simulato. Cinque nuovi test coprono due archivi indipendenti, conferme accorpate, duplicati, riapertura, messaggi fuori ordine o non validi, sostituzione del Watch, risultato parziale, migrazione e indipendenza fra ricevuta iPhone e conferma Salute. Build Release senza firma riuscita anche dal contenuto dell’indice Git privo di team. Controllate nel bundle Watch le descrizioni dei permessi e la modalità workout-processing.
+
+XCUITest superato su iPhone 16 simulato. Ogni esecuzione Debug usa un archivio temporaneo distinto e disabilita il trasporto per non inviare la seduta di prova. Il test preme «Salva e invia al Watch», controlla la seduta da 10 minuti, termina e riapre l’app, verifica che sia ancora programmata. Richiede un simulatore iOS 27 disponibile, ad esempio quello denominato Run74 QA.
+
+```sh
+xcodebuild test -project Run74.xcodeproj -scheme Run74 -destination 'platform=iOS Simulator,name=Run74 QA' -parallel-testing-enabled NO
+```
+
+Prova separata con WatchConnectivity attivo su coppia simulata. Creazione persistente sul telefono riuscita. La seduta non è comparsa sul Watch e il telefono non ha mostrato «Pronto sul Watch». Dettagli in KNOWN_ISSUES.md. Nessun test HealthKit con sensori reali, nessuna installazione fisica M2. Alla ripresa del collaudo eseguire il percorso M2 della matrice, verificare conferma prima di disconnettere, autorizzazioni negate, risultato unico alla riconnessione, apertura senza debugger e coerenza con Salute.

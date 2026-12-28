@@ -51,3 +51,9 @@ Il [mirroring HealthKit](https://developer.apple.com/videos/play/wwdc2023/10023/
 I due target condividono la stessa schermata SwiftUI fino alla divergenza dei flussi. Una sola istanza di RunStore per archivio, conservata a livello App. Tutte le scritture passano per quel ModelActor. L’isolamento non si estende a due contenitori indipendenti aperti sullo stesso percorso. Apertura con @concurrent fuori dal MainActor, tentativo esplicito dopo errore, OSLog limitato a esito e tipo di errore. Nessuna autorizzazione sanitaria o di posizione richiesta in questa fase.
 
 Riferimenti Apple per [ciclo di vita SwiftUI](https://developer.apple.com/documentation/swiftui/app), [Logger](https://developer.apple.com/documentation/os/logger), [archivio senza CloudKit](https://developer.apple.com/documentation/swiftdata/modelconfiguration/cloudkitdatabase-swift.struct/none) e [Swift Testing](https://developer.apple.com/documentation/testing).
+
+## Stato M2
+
+Il telefono salva la prescrizione con un UUID. Il Watch risponde solo dopo il salvataggio locale. Il registratore usa un secondo UUID anche come [identificativo di sincronizzazione HealthKit](https://developer.apple.com/documentation/healthkit/hkmetadatakeysyncidentifier). La sessione outdoor usa il builder associato per durata e distanza. Chiede solo scrittura del workout e lettura della distanza al primo avvio. Il target Watch dichiara HealthKit, descrizioni di utilizzo e workout-processing. La traccia GPS esplicita, il recupero della sessione attiva e la pausa restano in M3.
+
+Le due app condividono WatchBridge. Attivazione, ritorno in primo piano e ricezione di un contesto provocano la riconciliazione seriale. Il contenuto locale resta consultabile senza collegamento. Il bridge evita di ripubblicare lo stesso payload e continua a trasmettere il risultato locale anche in presenza di dati in ingresso incompatibili. Il codice non assume tempi di consegna. Per M2 vale ADR 006.
