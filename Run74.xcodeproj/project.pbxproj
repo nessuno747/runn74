@@ -1,0 +1,406 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		611188B62DBAB343129EB709 /* Run74Watch.app in Embed Watch Content */ = {
+			isa = PBXBuildFile;
+			fileRef = CE2618B2CE4C758539A5BBF1 /* Run74Watch.app */;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		0D5C2C7B4CE92CC3D6C89BC0 /* Run74App.swift in Run74 */ = {
+			isa = PBXBuildFile;
+			fileRef = 14761DC3C39CC04628150778 /* Run74App.swift */;
+		};
+		584C672F521C752BA8D1EDF1 /* DataStore in Run74 */ = {
+			isa = PBXBuildFile;
+			productRef = B07C34C644B54C63A18234B0 /* DataStore for Run74 */;
+		};
+		ABC78508D673B6F66CB44204 /* Run74App.swift in Run74Watch */ = {
+			isa = PBXBuildFile;
+			fileRef = 14761DC3C39CC04628150778 /* Run74App.swift */;
+		};
+		E1147BB6E0500B7BA8114F0D /* DataStore in Run74Watch */ = {
+			isa = PBXBuildFile;
+			productRef = 7EF741B397B3DD46A9D6352B /* DataStore for Run74Watch */;
+		};
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		17EFE935782E6DB864B38F81 /* Watch Proxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 985959785319747668373CC6 /* Project */;
+			proxyType = 1;
+			remoteGlobalIDString = EBA2D0FCDFA97EA0D01EA7E4;
+			remoteInfo = Run74Watch;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		39A828BBCAD8DB4CF2D7F341 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				611188B62DBAB343129EB709 /* Run74Watch.app in Embed Watch Content */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			name = "Embed Watch Content";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		14761DC3C39CC04628150778 /* Run74App.swift */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = Apps/Shared/Run74App.swift;
+			sourceTree = "<group>";
+		};
+		4F791023103D379F1F345874 /* Run74.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Run74.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		CE2618B2CE4C758539A5BBF1 /* Run74Watch.app */ = {
+			isa = PBXFileReference;
+			explicitFileType = wrapper.application;
+			includeInIndex = 0;
+			path = Run74Watch.app;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0EAC0152A07027CD7912441D /* Run74 Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				584C672F521C752BA8D1EDF1 /* DataStore in Run74 */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0D0E7C03B6CDC155A0D82E0 /* Run74Watch Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1147BB6E0500B7BA8114F0D /* DataStore in Run74Watch */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4EDC8BFAFC6BD936B849F38C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4F791023103D379F1F345874 /* Run74.app */,
+				CE2618B2CE4C758539A5BBF1 /* Run74Watch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		EB814BE3CA3B78C0734C5605 /* Main */ = {
+			isa = PBXGroup;
+			children = (
+				14761DC3C39CC04628150778 /* Run74App.swift */,
+				4EDC8BFAFC6BD936B849F38C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1F28368CF7CD7EBB767D5E61 /* Run74 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CB836D08484EC63BFE56C17 /* Configurations for Run74 */;
+			buildPhases = (
+				0A5C7794717485D5477D5CE7 /* Run74 Sources */,
+				0EAC0152A07027CD7912441D /* Run74 Frameworks */,
+				0A9479B92DABC117DACD3FC8 /* Run74 Resources */,
+				39A828BBCAD8DB4CF2D7F341 /* Embed Watch Content */,
+			);
+			buildRules = ();
+			dependencies = (
+				5DF5377EA56B3A68BB26D403 /* Watch Dependency */,
+			);
+			name = Run74;
+			packageProductDependencies = (
+				B07C34C644B54C63A18234B0 /* DataStore for Run74 */,
+			);
+			productName = Run74;
+			productReference = 4F791023103D379F1F345874 /* Run74.app */;
+			productType = "com.apple.product-type.application";
+		};
+		EBA2D0FCDFA97EA0D01EA7E4 /* Run74Watch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CED99552963CBB0BF2D6CECD /* Configurations for Run74Watch */;
+			buildPhases = (
+				976482E9ECDCEF9FE0C7F449 /* Run74Watch Sources */,
+				E0D0E7C03B6CDC155A0D82E0 /* Run74Watch Frameworks */,
+				51E9CE31B5BEED6E96474C43 /* Run74Watch Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = Run74Watch;
+			packageProductDependencies = (
+				7EF741B397B3DD46A9D6352B /* DataStore for Run74Watch */,
+			);
+			productName = Run74Watch;
+			productReference = CE2618B2CE4C758539A5BBF1 /* Run74Watch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		985959785319747668373CC6 /* Project */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2730;
+				LastUpgradeCheck = 2730;
+			};
+			buildConfigurationList = 98D3DFB471B5C81510F8AAEF /* Configurations for Project */;
+			developmentRegion = it;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				it,
+				Base,
+			);
+			mainGroup = EB814BE3CA3B78C0734C5605 /* Main */;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BFE6CC86639977ED64A73E1E /* Run74Kit */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 4EDC8BFAFC6BD936B849F38C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1F28368CF7CD7EBB767D5E61 /* Run74 */,
+				EBA2D0FCDFA97EA0D01EA7E4 /* Run74Watch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0A9479B92DABC117DACD3FC8 /* Run74 Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		51E9CE31B5BEED6E96474C43 /* Run74Watch Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A5C7794717485D5477D5CE7 /* Run74 Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0D5C2C7B4CE92CC3D6C89BC0 /* Run74App.swift in Run74 */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		976482E9ECDCEF9FE0C7F449 /* Run74Watch Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				ABC78508D673B6F66CB44204 /* Run74App.swift in Run74Watch */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5DF5377EA56B3A68BB26D403 /* Watch Dependency */ = {
+			isa = PBXTargetDependency;
+			target = EBA2D0FCDFA97EA0D01EA7E4 /* Run74Watch */;
+			targetProxy = 17EFE935782E6DB864B38F81 /* Watch Proxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E20609128BE34B268B1C1700 /* Project Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_VERSION = 6.0;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 0.1.0;
+				CODE_SIGN_STYLE = Automatic;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		06D9FAC4492C016BD6137653 /* Project Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				SWIFT_VERSION = 6.0;
+				CURRENT_PROJECT_VERSION = 1;
+				MARKETING_VERSION = 0.1.0;
+				CODE_SIGN_STYLE = Automatic;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		496DBD338E8784629F43B3D8 /* Run74 Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Run74;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.run74.personal;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Debug;
+		};
+		1A8057CCDF28DB82FB55DA92 /* Run74 Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Run74;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.run74.personal;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				SUPPORTS_MACCATALYST = NO;
+			};
+			name = Release;
+		};
+		3E0B9FC587FEAEB2532217EC /* Run74Watch Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Run74;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.run74.personal;
+				PRODUCT_BUNDLE_IDENTIFIER = com.run74.personal.watchkitapp;
+				SKIP_INSTALL = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+			};
+			name = Debug;
+		};
+		B959853B5197FF52C82E15AD /* Run74Watch Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Run74;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 27.0;
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = com.run74.personal;
+				PRODUCT_BUNDLE_IDENTIFIER = com.run74.personal.watchkitapp;
+				SKIP_INSTALL = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		98D3DFB471B5C81510F8AAEF /* Configurations for Project */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E20609128BE34B268B1C1700 /* Project Debug */,
+				06D9FAC4492C016BD6137653 /* Project Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4CB836D08484EC63BFE56C17 /* Configurations for Run74 */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				496DBD338E8784629F43B3D8 /* Run74 Debug */,
+				1A8057CCDF28DB82FB55DA92 /* Run74 Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CED99552963CBB0BF2D6CECD /* Configurations for Run74Watch */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E0B9FC587FEAEB2532217EC /* Run74Watch Debug */,
+				B959853B5197FF52C82E15AD /* Run74Watch Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		BFE6CC86639977ED64A73E1E /* Run74Kit */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/Run74Kit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B07C34C644B54C63A18234B0 /* DataStore for Run74 */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BFE6CC86639977ED64A73E1E /* Run74Kit */;
+			productName = DataStore;
+		};
+		7EF741B397B3DD46A9D6352B /* DataStore for Run74Watch */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BFE6CC86639977ED64A73E1E /* Run74Kit */;
+			productName = DataStore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 985959785319747668373CC6 /* Project */;
+}
