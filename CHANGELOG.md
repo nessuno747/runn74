@@ -19,3 +19,5 @@
 - Introdotte conferme persistenti, indicazione di risultato parziale, protezione delle scritture Salute non confermate e riepilogo dell’ultima corsa.
 - Superati 13 test del package su ciascuna piattaforma di prova e un test UI su iPhone simulato. Ripetuto il benchmark su Mac.
 - Trasferimento sulla coppia simulata rimasto in attesa. Collaudo dei dispositivi fisici sospeso.
+
+- Installata e avviata M2 su iPhone 16, versione locale 0.2.0 (2). Collaudo Watch ancora sospeso.

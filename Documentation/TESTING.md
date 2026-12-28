@@ -54,4 +54,8 @@ XCUITest superato su iPhone 16 simulato. Ogni esecuzione Debug usa un archivio t
 xcodebuild test -project Run74.xcodeproj -scheme Run74 -destination 'platform=iOS Simulator,name=Run74 QA' -parallel-testing-enabled NO
 ```
 
-Prova separata con WatchConnectivity attivo su coppia simulata. Creazione persistente sul telefono riuscita. La seduta non è comparsa sul Watch e il telefono non ha mostrato «Pronto sul Watch». Dettagli in KNOWN_ISSUES.md. Nessun test HealthKit con sensori reali, nessuna installazione fisica M2. Alla ripresa del collaudo eseguire il percorso M2 della matrice, verificare conferma prima di disconnettere, autorizzazioni negate, risultato unico alla riconnessione, apertura senza debugger e coerenza con Salute.
+Prova separata con WatchConnectivity attivo su coppia simulata. Creazione persistente sul telefono riuscita. La seduta non è comparsa sul Watch e il telefono non ha mostrato «Pronto sul Watch». Dettagli in KNOWN_ISSUES.md. Nessun test HealthKit con sensori reali né avvio sul Watch fisico in questa prova. Alla ripresa del collaudo eseguire il percorso M2 della matrice, verificare conferma prima di disconnettere, autorizzazioni negate, risultato unico alla riconnessione, apertura senza debugger e coerenza con Salute.
+
+### Aggiornamento fisico M2 · 28 dicembre 2026
+
+iPhone 16 con iOS 27.2.1, aggiornamento in loco da M1, sorgenti 376a906. Firma verificata e profilo compatibile con il telefono. Per distinguere l’installazione, build Debug con override locali MARKETING_VERSION=0.2.0 e CURRENT_PROJECT_VERSION=2. devicectl ha confermato versione installata, avvio e presenza del processo. Nessuna verifica visiva della schermata fisica, nessuna prova sul Watch o con i sensori.

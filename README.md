@@ -2,7 +2,7 @@
 
 Assistente personale per la corsa su iPhone e Apple Watch. Pianificazione, registrazione e analisi locali, utilizzabili senza rete. Nessun servizio remoto richiesto.
 
-**28 dicembre 2026 · M2 in verifica.** La versione installata sul telefono fisico resta M1. La nuova build introduce una corsa a tempo, l’invio al Watch e il riepilogo. La consegna tra dispositivi e la registrazione HealthKit devono ancora essere verificate. Non affidare a questa versione una corsa reale.
+**28 dicembre 2026 · M2 in verifica.** M2 installata e avviata su iPhone 16. La nuova build introduce una corsa a tempo, l’invio al Watch e il riepilogo. La consegna tra dispositivi e la registrazione HealthKit devono ancora essere verificate. Non affidare a questa versione una corsa reale.
 
 ## Flusso di prova
 

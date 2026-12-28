@@ -23,7 +23,7 @@ Dopo la discovery, Xcode 27.3 (27C47) è stato installato e selezionato. SDK e r
 
 ## M2 · Verifiche aperte
 
-- I simulatori risultano abbinati, ma nel tentativo di trasferimento la seduta è rimasta in attesa sul telefono. Il servizio wcd ha segnalato errori di enumerazione delle app e di connessione ad appconduitd. Non è stata dimostrata la causa. Nessuna prova del trasporto su hardware fisico o della sessione con sensori. M1 rimane installata sul telefono.
+- I simulatori risultano abbinati, ma nel tentativo di trasferimento la seduta è rimasta in attesa sul telefono. Il servizio wcd ha segnalato errori di enumerazione delle app e di connessione ad appconduitd. Non è stata dimostrata la causa. Nessuna prova del trasporto su hardware fisico o della sessione con sensori. M2 è installata su iPhone. Collaudo Watch sospeso.
 - La seduta resta bloccata in attesa se il Watch è indisponibile. M2 non prevede annullamento, sostituzione o riconciliazione dopo azzeramento dell’iPhone. Non disinstallare con risultati pendenti.
 - Una terminazione anomala prima del salvataggio locale può perdere la corsa. Il tentativo di risalvataggio dopo un errore locale è disponibile finché la vista è aperta. Le interruzioni ricevute dal delegato producono un risultato parziale quando possibile.
 - Il marcatore di scrittura in Salute sopravvive al riavvio. Se manca la conferma, il messaggio può permanere anche quando Salute ha salvato correttamente. Riconciliazione automatica ancora da implementare. Non riscrivere alla cieca.
