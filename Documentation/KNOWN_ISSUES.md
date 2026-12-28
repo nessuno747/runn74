@@ -4,7 +4,7 @@
 
 Mac arm64, macOS 27.4 build 26D5036g, Swift e Swift Package Manager 6.4.4, Git 2.54.0, xmllint presente. Cartella inizialmente vuota, Git inizializzato su main. Circa 39 GiB disponibili al controllo, verificare spazio prima di scaricare i runtime.
 
-Dopo la discovery, Xcode 27.3 (27C47) è stato installato e selezionato. SDK e runtime iOS e watchOS 27.3 disponibili. Instruments elenca Time Profiler, Allocations, Leaks e Power Profiler. Simulazioni su iPhone 16 e Apple Watch SE 3 da 40 mm. iPhone fisico 27.2.1 collegato, identità di firma valida. Installazione riuscita, primo avvio bloccato. Verificare su iPhone in Impostazioni → Generali → VPN e gestione dispositivo la fiducia nel proprio certificato sviluppatore. Watch fisico non ancora rilevato.
+Dopo la discovery, Xcode 27.3 (27C47) è stato installato e selezionato. SDK e runtime iOS e watchOS 27.3 disponibili. Instruments elenca Time Profiler, Allocations, Leaks e Power Profiler. Simulazioni su iPhone 16 e Apple Watch SE 3 da 40 mm. iPhone fisico 27.2.1 collegato, identità di firma valida. Installazione riuscita e avvio confermato dal proprietario. Collaudo sul Watch fisico in pausa.
 
 ## Completamento della firma M1
 
