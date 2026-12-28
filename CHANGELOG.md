@@ -12,3 +12,5 @@
 - Verificati avvio e riavvio sui simulatori, 8 test su ciascuna piattaforma di prova e benchmark sintetico Release su Mac.
 - Revisione indipendente con correzione delle esclusioni Git e gestione di un solo archivio per app. Prove aggiuntive per scritture concorrenti ed errori di apertura.
 - Firma personale e collaudo sui dispositivi fisici ancora pendenti.
+
+- Prima installazione firmata su iPhone riuscita. Avvio e collaudo Watch ancora pendenti.

@@ -26,7 +26,7 @@ M0 comprende inventario locale, revisione indipendente di architettura e dati, c
 
 Xcode 27.3. Superati tutti gli 8 test su ciascuno dei tre ambienti, macOS arm64, iPhone 16 simulato iOS 27.3 e Apple Watch SE 3 40 mm simulato watchOS 27.3. Due test del dominio e sei di persistenza. Inclusi passo con valori non validi, migrazione e riapertura, limiti calendario, sostituzione per UUID, lotti invalidi, replay, conflitti tra scritture concorrenti sullo stesso attore e conservazione di un file che impedisce l’apertura.
 
-Build Release generica per iOS con Watch incorporato e firma disabilitata, build Debug per i due simulatori. Verificati visivamente avvio e riavvio di entrambe le app con messaggio «Archivio locale pronto». I due simulatori risultano abbinati e connessi. Questa verifica non è un test XCUITest. Nessuna prova fisica o di trasferimento eseguita.
+Build Release generica per iOS con Watch incorporato e firma disabilitata, build Debug per i due simulatori. Verificati visivamente avvio e riavvio di entrambe le app con messaggio «Archivio locale pronto». I due simulatori risultano abbinati e connessi. Questa verifica non è un test XCUITest. Prove di trasferimento ancora da eseguire. Per il dispositivo fisico vedere il resoconto successivo.
 
 Dalla radice per le build e i test su Mac, poi dalla cartella del package per i simulatori con i nomi indicati. Lo schema aggregato del package esegue entrambe le suite.
 
@@ -39,3 +39,7 @@ cd Packages/Run74Kit
 xcodebuild test -scheme Run74Kit-Package -destination 'platform=iOS Simulator,name=iPhone 16' -parallel-testing-enabled NO
 xcodebuild test -scheme Run74Kit-Package -destination 'platform=watchOS Simulator,name=Apple Watch SE 3 (40mm)' -parallel-testing-enabled NO
 ```
+
+### Prima installazione fisica M1
+
+iPhone 16 con iOS 27.2.1 e modalità sviluppatore attiva. Il profilo generato per la destinazione generica non includeva il telefono (0xe8008012). La build Debug destinata al telefono con registrazione e aggiornamento automatico del provisioning ha risolto l’errore. Firma verificata con codesign e installazione di Run74 0.1.0 (1) confermata da devicectl. Primo avvio negato da iOS per ragioni di sicurezza, da controllare la fiducia nel certificato. Watch fisico non rilevato. Team fornito localmente a entrambi i target senza registrarlo in Git.
