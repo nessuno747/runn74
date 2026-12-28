@@ -21,3 +21,21 @@ Usare Swift Testing per il dominio, XCTest per integrazione e prestazioni, XCUIT
 Per ogni esecuzione registrare commit, build, piattaforma, dispositivo generico, versioni, fixture, procedura, esito atteso e osservato, misure e anomalie. Mai conservare identificativi hardware, percorsi reali o valori sanitari personali. Distinguere superato, fallito, bloccato e non eseguito. I test su simulatore non sostituiscono la prova con dispositivi abbinati.
 
 M0 comprende inventario locale, revisione indipendente di architettura e dati, controllo dei collegamenti e verifica di buona formazione dei due esempi con xmllint --nonet --noout. Nessun test applicativo eseguito.
+
+## M1 · 28 dicembre 2026
+
+Xcode 27.3. Superati tutti gli 8 test su ciascuno dei tre ambienti, macOS arm64, iPhone 16 simulato iOS 27.3 e Apple Watch SE 3 40 mm simulato watchOS 27.3. Due test del dominio e sei di persistenza. Inclusi passo con valori non validi, migrazione e riapertura, limiti calendario, sostituzione per UUID, lotti invalidi, replay, conflitti tra scritture concorrenti sullo stesso attore e conservazione di un file che impedisce l’apertura.
+
+Build Release generica per iOS con Watch incorporato e firma disabilitata, build Debug per i due simulatori. Verificati visivamente avvio e riavvio di entrambe le app con messaggio «Archivio locale pronto». I due simulatori risultano abbinati e connessi. Questa verifica non è un test XCUITest. Nessuna prova fisica o di trasferimento eseguita.
+
+Dalla radice per le build e i test su Mac, poi dalla cartella del package per i simulatori con i nomi indicati. Lo schema aggregato del package esegue entrambe le suite.
+
+```sh
+swift test --package-path Packages/Run74Kit
+xcodebuild -project Run74.xcodeproj -scheme Run74 -configuration Release -destination 'generic/platform=iOS' CODE_SIGNING_ALLOWED=NO build
+xcodebuild -project Run74.xcodeproj -scheme Run74Watch -destination 'generic/platform=watchOS Simulator' CODE_SIGNING_ALLOWED=NO build
+xcodebuild -project Run74.xcodeproj -scheme Run74 -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+cd Packages/Run74Kit
+xcodebuild test -scheme Run74Kit-Package -destination 'platform=iOS Simulator,name=iPhone 16' -parallel-testing-enabled NO
+xcodebuild test -scheme Run74Kit-Package -destination 'platform=watchOS Simulator,name=Apple Watch SE 3 (40mm)' -parallel-testing-enabled NO
+```

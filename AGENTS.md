@@ -1,6 +1,6 @@
 # Regole di lavoro per Run74
 
-Fino all’approvazione esplicita dell’architettura limitarsi alla discovery e alla documentazione. Seguire la [roadmap](Documentation/ROADMAP.md) una milestone per volta.
+Architettura approvata il 28 dicembre 2026. Seguire la [roadmap](Documentation/ROADMAP.md) una milestone per volta.
 
 - Il responsabile 01 assegna compiti, file, contratti, criteri di accettazione e prove prima delle modifiche. Parallelizzare solo attività indipendenti, con proprietà esclusiva dei file. Usare branch separati se necessario.
 - Assegnare le competenze secondo il compito. 02 iOS e 08 UX curano interfaccia e accessibilità. 03 watchOS e 06 integrazione gestiscono sessioni e collegamento. 04 dati cura archivi e formati. 05 motore cura regole e fonti sportive. 07 audio verifica uscite, interruzioni e aptica.

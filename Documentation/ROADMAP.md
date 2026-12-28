@@ -1,10 +1,10 @@
 # Roadmap e criteri di uscita
 
-Ordine incrementale. Ogni fase richiede revisione indipendente, misure indicate in [Prestazioni](PERFORMANCE.md), prove in [Collaudo](TESTING.md) e aggiornamento dei limiti. Le prove bloccate rimangono aperte. Le attività future sono proposte.
+Ordine incrementale. Ogni fase richiede revisione indipendente, misure indicate in [Prestazioni](PERFORMANCE.md), prove in [Collaudo](TESTING.md) e aggiornamento dei limiti. Le prove bloccate rimangono aperte. M0 approvata il 28 dicembre 2026. M1 in corso, con collaudo fisico pendente. Le attività future sono proposte.
 
 | M | Consegna e responsabili | Evidenza necessaria |
 |---|---|---|
-| 0 | 01 e specialisti · Discovery e ADR | Inventario, vincoli Apple, modello, strategia e approvazione. Ambiente mobile e firma ancora da verificare. |
+| 0 | 01 e specialisti · Discovery e ADR | Inventario, vincoli Apple, modello, strategia e approvazione. SDK verificati in M1, firma da provare. |
 | 1 | 01, 02, 03, 04 · Progetto, target, package, archivio, OSLog e test | Build dei due target e prove di riapertura archivio, migrazione di prova e carico sintetico. Verificare anche la firma sui dispositivi. |
 | 2 | 02, 03, 06 · Una seduta semplice a tempo, trasferimento, registrazione reale minima e riepilogo | Predisporre su iPhone, confermare sul Watch, isolare il Watch, registrare tempo e distanza, salvare, riconnettere e vedere un solo risultato coerente. |
 | 3 | 03, 06, 02 · Motore completo e iPhone autonomo | GPS, FC e altre metriche disponibili, intervalli, comandi, persistenza, recupero, Salute e aptica compatibile verificati anche dopo interruzioni. |

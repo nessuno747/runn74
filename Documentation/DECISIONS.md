@@ -1,6 +1,6 @@
 # Registro delle decisioni architetturali
 
-Stato comune al 28 dicembre 2026 **proposto, in attesa di approvazione**. Ogni modifica rilevante richiede una nuova voce con motivazione, conseguenze e prova di accettazione.
+Stato comune al 28 dicembre 2026 **approvato dal proprietario**. Ogni modifica rilevante richiede una nuova voce con motivazione, conseguenze e prova di accettazione.
 
 ## ADR 001 · Monolite modulare
 
@@ -24,7 +24,7 @@ Privilegiare la raccolta cardiaca. Escludere WKInterfaceDevice.play durante tale
 
 ## Decisioni del proprietario
 
-- Dispositivi identificati e Personal Team gratuito confermato. Occorre approvare gli ADR tenendo conto del rinnovo settimanale della firma. Nessuna credenziale richiesta nel repository.
+- Dispositivi identificati e Personal Team gratuito confermato. Verificare il rinnovo settimanale sui dispositivi. Nessuna credenziale richiesta nel repository.
 - Prima di M5 decidere separatamente per 5 km e distanza personalizzata. Entrambe escluse in assenza di conferma.
 - Prima di M6 definire conservazione dopo cancellazione in Salute, protezione dei backup e criteri di unione fra fonti.
 - Prima di M7 approvare metodologie sportive, limiti delle stime e regole per storico insufficiente dopo la verifica delle fonti.

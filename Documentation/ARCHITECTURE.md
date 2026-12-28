@@ -1,10 +1,11 @@
-# Architettura proposta
+# Architettura approvata
 
 Un progetto Xcode con due app SwiftUI e un package Swift locale. Il telefono conserva lo storico e decide il piano. Ogni corsa ha un solo registratore. Nessun processo remoto. Nessuna sincronizzazione dell’intero archivio.
 
 ## Struttura prevista a partire da M1
 
     Run74.xcodeproj
+    Apps/Shared/
     Apps/iOS/
     Apps/watchOS/
     Packages/Run74Kit/Sources/
@@ -44,3 +45,9 @@ Il destinatario convalida versione, limiti e impronta, salva dati e ricevuta ins
 Richiedere [permessi](https://developer.apple.com/documentation/healthkit/authorizing-access-to-health-data) minimi per tipo e funzione, descrizioni di lettura e scrittura localizzate e capability per entrambi i target. L’esito della richiesta non prova il consenso alla lettura. Su iPhone combinare osservatore, [consegna in background](https://developer.apple.com/documentation/healthkit/hkhealthstore/enablebackgrounddelivery(for:frequency:withcompletion:)) con relativo entitlement e query ancorate a pagine anche alla riapertura. Salvare ancora e modifiche insieme. Non riesportare importazioni automaticamente. Gestire revoche e cancellazioni esplicite separatamente dai risultati vuoti.
 
 Il [mirroring HealthKit](https://developer.apple.com/videos/play/wwdc2023/10023/) serve solo agli eventi in diretta. Registrare il gestore al lancio. Usare ID, sequenza e scadenza per gli avvisi, mai riprodurre arretrati. Una sola uscita vocale selezionata per volta. Sintesi locale sull’iPhone con AirPods collegate al telefono oppure sul Watch con uscita propria. Nessun cambio forzato di dispositivo. Valutare [attenuazione musica e interruzione del parlato](https://developer.apple.com/documentation/avfaudio/avaudiosession/categoryoptions-swift.struct/interruptspokenaudioandmixwithothers) soltanto durante l’avviso, poi rilasciare la sessione notificando le altre app. Filtrare il passo con finestra temporale, permanenza fuori fascia, soglia di rientro e intervallo minimo tra avvisi. Limiti in [Problemi aperti](KNOWN_ISSUES.md).
+
+## Stato M1
+
+I due target condividono la stessa schermata SwiftUI fino alla divergenza dei flussi. Una sola istanza di RunStore per archivio, conservata a livello App. Tutte le scritture passano per quel ModelActor. L’isolamento non si estende a due contenitori indipendenti aperti sullo stesso percorso. Apertura con @concurrent fuori dal MainActor, tentativo esplicito dopo errore, OSLog limitato a esito e tipo di errore. Nessuna autorizzazione sanitaria o di posizione richiesta in questa fase.
+
+Riferimenti Apple per [ciclo di vita SwiftUI](https://developer.apple.com/documentation/swiftui/app), [Logger](https://developer.apple.com/documentation/os/logger), [archivio senza CloudKit](https://developer.apple.com/documentation/swiftdata/modelconfiguration/cloudkitdatabase-swift.struct/none) e [Swift Testing](https://developer.apple.com/documentation/testing).

@@ -1,4 +1,4 @@
-# Modello dati proposto · versione 1
+# Modello dati di riferimento
 
 Archivio SwiftData privato per dispositivo, senza CloudKit. UUID applicativi stabili creati all’origine, indipendenti dagli identificatori locali di SwiftData. Istanti assoluti UTC, giorno civile e fuso della pianificazione conservati separatamente. Settimana ISO da lunedì, intervalli chiusi a sinistra e aperti a destra. Metri, secondi, secondi/km, battiti/minuto e passi/minuto. Valore assente distinto da zero.
 
@@ -41,3 +41,9 @@ Checkpoint con ID attività, prescrizione, fase, ripetizione, estensioni, pause,
 [Schema versionato e migrazioni](https://developer.apple.com/documentation/swiftdata/schemamigrationplan) fin dal primo rilascio. Migrazione semplice se compatibile, personalizzata e verificata per trasformazioni. Conservare copia recuperabile prima delle modifiche, validare conteggi, relazioni e campioni. In caso di errore preservare l’originale e segnalare, mai azzerare automaticamente.
 
 Backup logico completo fuori allenamento a scritture sospese, con manifest, versioni, conteggi e checksum per blocco. Segnalare quanto è ancora solo sul Watch. Ripristino in archivio separato, validazione, migrazione e scambio recuperabile. Riconciliare code e ancore locali prima di riattivare invii evitando riscritture in Salute. Niente copia del solo file SQLite attivo. Proteggere archivio e temporanei nel contenitore dell’app, verificare scrittura a schermo bloccato e dopo riavvio. Proposta per la privacy da verificare su entrambi i dispositivi prima di usare dati reali. Escludere dai backup automatici archivio con file ausiliari, campioni, code e temporanei in directory controllate dall’app. Controllare [attributi di esclusione](https://developer.apple.com/documentation/foundation/urlresourcevalues/isexcludedfrombackup) dopo ricreazione o migrazione e verificare con un ripristino di prova. Senza un backup esplicito, perdere il dispositivo può quindi comportare perdita dei dati locali. File esportati sensibili, destinazione esplicita, eliminazione dei temporanei e scelta della protezione del backup prima di M6.
+
+## Sottoinsieme verificabile in M1
+
+RunSchemaV1 contiene la sola seduta datata con durata. RunSchemaV2 aggiunge attività e blocco sintetico con migrazione leggera. Il collegamento alla prescrizione è un UUID facoltativo per permettere una registrazione autonoma. Salvataggi locali a parità di UUID sostituiscono il riepilogo. I lotti contengono da 1 a 500 elementi con ID distinti. La query per intervallo ha limite obbligatorio da 1 a 500 e ordinamento per data e UUID.
+
+Un solo flusso di prova per attività. Blocco da 1 a 65.536 byte, chiave attività e sequenza. La replica identica è accettata, quella incompatibile è respinta. Il payload opaco serve a misurare la persistenza. Codec dei sensori, manifest, protezione a dispositivo bloccato e checkpoint di corsa restano da realizzare. Nessuna migrazione automatica con cancellazione del database in caso di errore.

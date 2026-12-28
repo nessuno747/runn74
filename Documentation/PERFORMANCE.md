@@ -39,3 +39,17 @@ Obiettivi iniziali da validare. Nessuna misura applicativa disponibile in M0. Us
 Confrontare Run74 e Allenamento Apple in sessioni distinte da 30, 60 e 120 minuti, almeno tre coppie per durata, alternando l’ordine. Stesso Watch, percorso comparabile, GPS, FC, schermo sempre attivo, connettività, condizioni meteo e audio equivalenti. Prima prova senza audio, poi ripetere lo scenario abituale. Separare le prove con profiler da quelle di consumo. Misurare anche il telefono quando usato per la voce.
 
 Registrare per prova carica iniziale e finale, durata, punti percentuali persi e normalizzati per ora, mediana e intervallo per gruppo, disconnessioni e lacune di tracciamento. Esplicitare l’incertezza del livello batteria arrotondato, soprattutto sui 30 minuti. Nessun vantaggio energetico dichiarato senza dati comparabili.
+
+## Prima misura M1 · 28 dicembre 2026
+
+Mac arm64 macOS 27.4, Xcode 27.3, Release, archivio temporaneo su disco. Comando dalla cartella Packages/Run74Kit con `swift build -c release --product StoreBenchmark` seguito da `/usr/bin/time -l .build/release/StoreBenchmark`. Un’esecuzione durante altre attività di sviluppo. 10.000 sedute, 10.000 attività, 10.000 blocchi da 1.600 byte equivalenti per volume a un milione di record sintetici da 16 byte. Ogni blocco ha un proprio salvataggio. Nessun caricamento dell’intero archivio in memoria.
+
+| Misura | Esito |
+|---|---|
+| Popolamento incluso avvio | 22,44 s |
+| Riapertura e lettura ultima attività con blocco | 11,08 ms |
+| 7 giorni, 30 intervalli, mediana / p95 / max | 0,43 / 1,77 / 1,80 ms |
+| 31 giorni, 30 intervalli, mediana / p95 / max | 1,05 / 1,54 / 1,58 ms |
+| Picco RSS del processo benchmark | 23.822.336 byte |
+
+Le query misurano il ritorno dei valori di dominio, senza rendering. Riapertura nello stesso processo, cache del sistema non svuotata. Prova favorevole al mantenimento di SwiftData per M2. Questi tempi non misurano l’avvio delle app, il consumo del Watch o l’elaborazione di un milione di misurazioni reali. Confronti per taglia, avvio a freddo, Instruments ed energia su hardware restano aperti.
